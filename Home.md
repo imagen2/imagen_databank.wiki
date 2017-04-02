@@ -2,6 +2,17 @@ We discuss software infrastructure of the Imagen project.
 
 ## Recruitment and acquisition centres
 
+The Imagen project is a longitudinal study with 4 time points so far:
+
+| ID  | Time point    | Age |
+|:----|---------------|----:|
+| BL  | _baseline_    |  14 |
+| FU1 | _follow-up 1_ |  16 |
+| FU2 | _follow-up 2_ |  19 |
+| FU3 | _follow-up 3_ |  22 |
+
+The databank team collect, curate, and publish data from the following recruitment and acquisition centres:
+
 | ID | CENTRE      |
 |---:|-------------|
 | 01 | LONDON      |
