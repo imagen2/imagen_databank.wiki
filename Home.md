@@ -132,5 +132,12 @@ Documentation inherited from the initial database team for _baseline_ (BL) and _
   </tr>
   <tr>
     <td colspan="2">To access BL, FU1 and FU2 data, use the new Imagen V2 server. The legacy XNAT server will remain available to serve BL/FU1 data frozen in its 2011 state.</td>
+  </tr>  <tr>
+    <td rowspan="2">imagen_data.zip</td>
+    <td>John Rogers</td>
+    <td>2017-02-14</td>
+  </tr>
+  <tr>
+    <td colspan="2">original Imagen SPPS processing scripts for Psytools</td>
   </tr>
 </table>
