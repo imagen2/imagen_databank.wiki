@@ -138,6 +138,6 @@ Documentation inherited from the initial database team for _baseline_ (BL) and _
     <td>2017-02-14</td>
   </tr>
   <tr>
-    <td colspan="2">original Imagen SPSS processing scripts for Psytools</td>
+    <td colspan="2">Original Imagen SPSS processing scripts for Psytools</td>
   </tr>
 </table>
