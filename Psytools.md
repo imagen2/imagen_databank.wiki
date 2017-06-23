@@ -1,4 +1,4 @@
-We use Psytools questionnaires to collect demographics, clinical and environmental data:
+We use Psytools and Dawba questionnaires to collect demographics, clinical and environmental data:
 
 | Acronym            | Instrument name |
 |--------------------|-----------------|
@@ -14,5 +14,11 @@ We use Psytools questionnaires to collect demographics, clinical and environment
 | KIRBY              | Monetary-Choice Questionnaire |
 | DOT PROBE          | Emotional Dot Probe |
 | IDENT              | Morphed Faces Task |
-| ...                | ... |
-| ...                | ... |
+| PALP               | Passive Avoidance Learning Paradigm |
+| SDQ                | [Strengths and Difficulties Questionnaire](https://doi.org/10.1111/j.1469-7610.1997.tb01545.x) |
+| DAWBA              | Development and Well-Being Assessment |
+| CTS                | [Conflict Tactics Scales](https://doi.org/10.2307/351733) || CTS                | [Conflict Tactics Scales](https://doi.org/10.2307/351733) |
+| GEN                | Genetic Screening and Family History of Psychiatric Disorders |
+| TLFB               | [Alcohol Timeline Followback](https://doi.org/10.1016/0376-8716(96)01263-X) |
+| LEQ                | [Life-Events Questionnaire](http://www.jstor.org/stable/2136681) |
+| PBQ                | [Pregnancy and Birth Questionnaire](https://doi.org/10.1002/hbm.20402) |
