@@ -36,5 +36,5 @@ The databank team collect, curate, and publish data from the following recruitme
 ## Databank operations
 
 Databank operations are described in specific pages:
-* [[Psytools]]: download, anonymize and preprocess [Psytools](https://www.delosis.com) questionnaires from Delosis servers.
+* [[Questionnaires]]: download, anonymize and preprocess questionnaires.
 * [[Additional documentation]] used to be available from old Imagen XNAT server and has now been made available on the new Imagen v2 server via SFTP only.
