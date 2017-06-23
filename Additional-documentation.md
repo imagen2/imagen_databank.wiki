@@ -1,6 +1,6 @@
-# Documentation from the baseline and follow-up 1
+## Documentation from baseline and follow-up 1
 
-Documentation inherited from the initial database team for _baseline_ (BL) and _follow up 1_ (FU1) used to be available from the old Imagen XNAT server. It is now available via SFTP on the Imagen database server.
+Documentation inherited from the initial database team for _baseline_ (BL) and _follow up 1_ (FU1) used to be published on the old Imagen XNAT server. It is now available from the Imagen database server via SFTP only.
 
 <table>
   <tr>
