@@ -1,6 +1,6 @@
-## Additional Documentation
+# Documentation from the baseline and follow-up 1
 
-Documentation inherited from the initial database team for _baseline_ (BL) and _follow up 1_ (FU1) is available via SFTP on the Imagen database server.
+Documentation inherited from the initial database team for _baseline_ (BL) and _follow up 1_ (FU1) used to be available from the old Imagen XNAT server. It is now available via SFTP on the Imagen database server.
 
 <table>
   <tr>
@@ -25,7 +25,7 @@ Documentation inherited from the initial database team for _baseline_ (BL) and _
     <td>2010-11-03</td>
   </tr>
   <tr>
-    <td colspan="2">Slides of the presentation done at Berlin workshop on Database Handling ( 28th of October 2010 )</td>
+    <td colspan="2">Slides of the presentation done at Berlin workshop on Database Handling (28th of October 2010)</td>
   </tr>
   <tr>
     <td rowspan="2">processings_faq.pdf</td>
