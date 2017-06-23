@@ -4,7 +4,7 @@ Now available from the Imagen database server via SFTP only:
 
 **`sftp://imagen2.cea.fr/documents`**
 
-The documentation inherited from the initial database team for _baseline_ (BL) and _follow up 1_ (FU1) and used to be published on the old Imagen XNAT server:
+The documentation inherited from the initial database team for _baseline_ (BL) and _follow up 1_ (FU1) used to be published on the old Imagen XNAT server:
 
 <table>
   <tr>
