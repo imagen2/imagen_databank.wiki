@@ -1,5 +1,3 @@
-## Documentation from baseline and follow-up 1
-
 Now available from the Imagen database server via SFTP only:
 
 **`sftp://imagen2.cea.fr/documents`**
