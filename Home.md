@@ -30,8 +30,8 @@ The databank team collect, curate, and publish data from the following recruitme
   * **Psytools data** are exported daily and automatically from the [Delosis server](https://www.delosis.com) into CSV files pseudonymized with _PSC1_.
   * The database team manually download **Dawba data** from the [Dawba server](https://dawbacore.net) into CSV files pseudonymized with specific _Dawba_ codes, different for each time point.
   * **Cantab data** are sent alongside neuroimaging data.
-* Acquisition centres pseudonymize biological samples at the source using _PSC1_ codes. The biobank team collect samples and collate genetic data before sending them to the databank.
-* Acquisition centres anonymize DICOM files before sending them to the databank. Again subjects are identified by their _PSC1_ code only.
+* Acquisition centres pseudonymize **biological samples** at the source using _PSC1_ codes. The biobank team collect samples and collate genetic data before sending them to the databank.
+* Acquisition centres anonymize **DICOM files** before sending them to the databank. Again subjects are identified by their _PSC1_ code only.
 
 ## Databank operations
 
