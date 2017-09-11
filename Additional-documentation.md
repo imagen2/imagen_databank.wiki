@@ -107,6 +107,6 @@ The documentation inherited from the initial database team for _baseline_ (BL) a
     <td>2015-10-08</td>
   </tr>
   <tr>
-    <td colspan="2">To access BL, FU1 and FU2 data, use the new Imagen V2 server. The legacy XNAT server will remain available to serve BL/FU1 data frozen in its 2011 state.</td>
+    <td colspan="2">To access BL, FU1 and FU2 data, use the new Imagen V2 server. The legacy XNAT server is not available anymore.</td>
   </tr>
 </table>
