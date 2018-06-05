@@ -109,4 +109,11 @@ The documentation inherited from the initial database team for _baseline_ (BL) a
   <tr>
     <td colspan="2">To access BL, FU1 and FU2 data, use the new Imagen V2 server. The legacy XNAT server is not available anymore.</td>
   </tr>
-</table>
+  <tr>
+    <td rowspan="2">SOP_Annex_FU2_16.06.2017.pdf</td>
+    <td>Dimitri Papadopoulos</td>
+    <td>Frauke Nees</td>
+  </tr>
+  <tr>
+    <td colspan="2">Describes the instruments and their variable names in FU2.</td>
+  </tr></table>
