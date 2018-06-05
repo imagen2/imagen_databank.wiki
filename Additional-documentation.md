@@ -111,8 +111,8 @@ The documentation inherited from the initial database team for _baseline_ (BL) a
   </tr>
   <tr>
     <td rowspan="2">SOP_Annex_FU2_16.06.2017.pdf</td>
-    <td>Dimitri Papadopoulos</td>
     <td>Frauke Nees</td>
+    <td>2018-03-25</td>
   </tr>
   <tr>
     <td colspan="2">Describes the instruments and their variable names in FU2.</td>
