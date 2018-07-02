@@ -99,15 +99,23 @@ The documentation inherited from the initial database team for _baseline_ (BL) a
     <td>2013-11-28</td>
   </tr>
   <tr>
-    <td colspan="2">DNA	methylation analyses in IMAGEN samples</td>
+    <td colspan="2">Processings details and authorships</td>
+  </tr>
+  <tr>
+    <td rowspan="2">IMAGEN gene expression_SD.docx</td>
+    <td>Barbara Ruggeri & Sylvane Desrivières</td>
+    <td>2015-06-18</td>
+  </tr>
+  <tr>
+    <td colspan="2">Gene expression analyses in IMAGEN samples</td>
   </tr>
   <tr>
     <td rowspan="2">Methylation protocol_final.pdf</td>
-    <td>Sylvane Desrivières</td>
+    <td>Sylvane Desrivières <i>et al.</i></td>
     <td>2015-06-25</td>
   </tr>
   <tr>
-    <td colspan="2">Summarizes work done in different labs on samples from waves 1 and 2 of baseline.</td>
+    <td colspan="2">DNA methylation analyses in IMAGEN samples</td>
   </tr>
   <tr>
     <td rowspan="2">IMAGEN_DATA_ACCESS_2015-10-08.pdf</td>
