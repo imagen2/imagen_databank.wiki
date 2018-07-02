@@ -99,7 +99,15 @@ The documentation inherited from the initial database team for _baseline_ (BL) a
     <td>2013-11-28</td>
   </tr>
   <tr>
-    <td colspan="2">Processings details and authorships</td>
+    <td colspan="2">DNA	methylation analyses in IMAGEN samples</td>
+  </tr>
+  <tr>
+    <td rowspan="2">Methylation protocol_final.pdf</td>
+    <td>Sylvane Desrivières</td>
+    <td>2015-06-25</td>
+  </tr>
+  <tr>
+    <td colspan="2">Summarizes work done in different labs on samples from waves 1 and 2 of baseline.</td>
   </tr>
   <tr>
     <td rowspan="2">IMAGEN_DATA_ACCESS_2015-10-08.pdf</td>
