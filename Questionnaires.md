@@ -1,4 +1,4 @@
-We use Psytools and Dawba questionnaires to collect demographics, clinical and environmental data:
+We use Psytools and Dawba questionnaires to collect demographics, clinical and environmental data. For further information please refer to the relevant SOP in the [online documentation](https://imagen-europe.com/resources/imagen-dataset/documentation/).
 
 | Acronym            | Instrument name |
 |--------------------|-----------------|
@@ -22,8 +22,6 @@ We use Psytools and Dawba questionnaires to collect demographics, clinical and e
 | TLFB               | [Alcohol Timeline Followback](https://doi.org/10.1016/0376-8716(96)01263-X) |
 | LEQ                | [Life-Events Questionnaire](http://www.jstor.org/stable/2136681) |
 | PBQ                | [Pregnancy and Birth Questionnaire](https://doi.org/10.1002/hbm.20402) |
-
-For further information please refer to the relevant SOP in the [online documentation](https://imagen-europe.com/resources/imagen-dataset/documentation/).
 
 The Excel resource files used to build the Psytools questionnaires are available via SFTP only. Some of the questionnaires are used under restrictive licensing, therefore these Excel resource files must remain confidential. Please do not disseminate them.
 
