@@ -37,4 +37,3 @@ The databank team collect, curate, and publish data from the following recruitme
 
 Databank operations are described in specific pages:
 * [[Questionnaires]]: download, anonymize and preprocess questionnaires.
-* [[Additional documentation]] used to be available from the old Imagen XNAT server, it has been moved to the [Imagen public web server](https://imagen-europe.com/resources/imagen-dataset/documentation/).
