@@ -26,12 +26,15 @@ The databank team collect, curate, and publish data from the following recruitme
 
 ## From acquisition centres to databank
 
+Acquisition centres send pseudonymized data to the database team:
 * Acquisition centres collect clinical and environmental data using [Psytools](https://www.delosis.com), [Dawba](http://dawba.info) and [Cantab](http://www.cambridgecognition.com/cantab/):
   * **Psytools data** are exported daily and automatically from the [Delosis server](https://www.delosis.com) into CSV files pseudonymized with _PSC1_.
   * The database team manually download **Dawba data** from the [Dawba server](https://dawbacore.net) into CSV files pseudonymized with specific _Dawba_ codes, different for each time point.
   * **Cantab data** are sent alongside neuroimaging data.
 * Acquisition centres pseudonymize **biological samples** at the source using _PSC1_ codes. The biobank team collect samples and collate genetic data before sending them to the databank.
 * Acquisition centres anonymize **DICOM files** before sending them to the databank. Again subjects are identified by their _PSC1_ code only.
+
+The database team, acting as a trusted third party, pseudonymize data a second time, by converting dates to age and _PSC1_ identifiers to _PSC2_. We provide a list of [[valid identifiers]] to help end-users detect and investigate possible identifier errors.
 
 ## Databank operations
 
