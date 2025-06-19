@@ -1,4 +1,13 @@
-We use Psytools and Dawba questionnaires to collect demographics, clinical and environmental data. For further information please refer to the relevant SOP in the [online documentation](https://imagen-europe.com/resources/imagen-dataset/documentation/).
+We use Psytools and Dawba questionnaires to collect demographics, clinical and environmental data. For further information please refer to the SOPs in the `documentation` folder.
+```
+sftp://imagen2.cea.fr/documentation/
+```
+The Excel resource files used to build the Psytools questionnaires are available from the `documentation/psytools` folder.
+```
+sftp://imagen2.cea.fr/documentation/psytools/
+```
+
+Some of the questionnaires are used under restrictive licensing, therefore these Excel resource files must remain confidential. Please do not disseminate them.
 
 | Acronym            | Instrument name |
 |--------------------|-----------------|
@@ -22,9 +31,3 @@ We use Psytools and Dawba questionnaires to collect demographics, clinical and e
 | TLFB               | [Alcohol Timeline Followback](https://doi.org/10.1016/0376-8716(96)01263-X) |
 | LEQ                | [Life-Events Questionnaire](http://www.jstor.org/stable/2136681) |
 | PBQ                | [Pregnancy and Birth Questionnaire](https://doi.org/10.1002/hbm.20402) |
-
-The Excel resource files used to build the Psytools questionnaires are available via SFTP only.
-
-**`sftp://imagen2.cea.fr/documentation/psytools/`**
-
-Some of the questionnaires are used under restrictive licensing, therefore these Excel resource files must remain confidential. Please do not disseminate them.
