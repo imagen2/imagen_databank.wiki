@@ -29,5 +29,5 @@ Some of the questionnaires are used under restrictive licensing, therefore these
 | CTS                | [Conflict Tactics Scales](https://doi.org/10.2307/351733) || CTS                | [Conflict Tactics Scales](https://doi.org/10.2307/351733) |
 | GEN                | Genetic Screening and Family History of Psychiatric Disorders |
 | TLFB               | [Alcohol Timeline Followback](https://doi.org/10.1016/0376-8716(96)01263-X) |
-| LEQ                | [Life-Events Questionnaire](http://www.jstor.org/stable/2136681) |
+| LEQ                | [Life-Events Questionnaire](https://doi.org/10.2307/2136681) |
 | PBQ                | [Pregnancy and Birth Questionnaire](https://doi.org/10.1002/hbm.20402) |
