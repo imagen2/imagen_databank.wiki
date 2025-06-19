@@ -12,7 +12,7 @@ Some of the questionnaires are used under restrictive licensing, therefore these
 | Acronym            | Instrument name |
 |--------------------|-----------------|
 | NEO PI-R / NEO-FFI | Revised NEO Personality Inventory / NEO Five-Factor Inventory |
-| TCI-R              | [Temperament and Character Inventory—Revised](http://psychobiology.wustl.edu/are-there-publications-on-the-tci/) |
+| TCI-R              | [Temperament and Character Inventory—Revised](https://doi.org/10.1176/appi.books.9781615376322.lg03) |
 | SURPS              | [Substance Use Risk Profile Scale](https://doi.org/10.1016/j.addbeh.2009.07.001) |
 | AUDIT              | [Alcohol Use Disorders Identification Test](https://doi.org/10.1111/j.1360-0443.1993.tb02093.x) |
 | ESPAD              | [European School Survey Project on Alcohol and Drugs](http://www.espad.org) |
